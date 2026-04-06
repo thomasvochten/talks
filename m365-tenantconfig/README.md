@@ -16,3 +16,4 @@ This talk has been presented at the following events:
 - [ExpertsLive NL 2025](https://www.expertslive.nl/), June 3, Nieuwegein (Netherlands)
 - [MC2MC Live](https://mc2mc.be/), September 11, Turnhout (Belgium)
 - [ESPC 2025](https://espc.tech/), December 1-4, Dublin (Ireland)
+- [Adriatics Tech Summit](https://www.adriaticstechsummit.com/), March 30-April 1, Sarajevo (Bosnia & Herzegovina)
