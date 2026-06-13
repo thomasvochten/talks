@@ -6,6 +6,7 @@ This is where I publish the public resources for my talks and workshops, such as
 
 ## ⌚ Recently added
 
+- [Take Control: Agent Management in Microsoft 365](m365-agentgov/README.md)
 - [Microsoft Sentinel for Developers](sentinel4devs/README.md)
 - [Microsoft 365 tenant setup & configuration. Been there, done that?](m365-tenantconfig/README.md)
 - [Making sense of Microsoft 365 Guest & External Access](m365-guest-ext/README.md)
