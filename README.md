@@ -6,6 +6,7 @@ This is where I publish the public resources for my talks and workshops, such as
 
 ## ⌚ Recently added
 
+- [Catch configuration drift in Microsoft 365 before it catches you](m365-configdrift/README.md)
 - [No Password, No MFA, No Problem? Securing Non-Human Identities](m365-nhidentity/README.md)
 - [Take Control: Agent Management in Microsoft 365](m365-agentgov/README.md)
 - [Microsoft Sentinel for Developers](sentinel4devs/README.md)
