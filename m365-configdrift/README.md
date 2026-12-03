@@ -6,7 +6,9 @@ After years of relying on community-developed solutions, Microsoft’s Tenant Co
 
 ## Slides
 
-[Download the slides here](m365-configdrift.pdf)
+[Download the slides](m365-configdrift.pdf)
+
+[Download the demo script](Demo-TenantConfigurationManagement.ps1)
 
 ## Events
 
